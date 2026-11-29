@@ -9,6 +9,18 @@
     "geom:bbox":"45.05692,3.42827,45.05692,3.42827",
     "geom:latitude":3.42827,
     "geom:longitude":45.05692,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Magaaoole",
+    "gn:country_code":"SO",
+    "gn:dem":192,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176013,
+    "gn:latitude":3.42827,
+    "gn:longitude":45.05692,
+    "gn:modification_date":"2020-08-02",
+    "gn:name":"Magaaoole",
+    "gn:timezone":"Africa/Mogadishu",
     "iso:country":"SO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108757825 (Bulo Burto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176013: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176013"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057335,
-    "wof:lastmodified":1795735169,
+    "wof:lastmodified":1795933139,
     "wof:name":"Magaaoole",
     "wof:parent_id":1108757825,
     "wof:placetype":"locality",

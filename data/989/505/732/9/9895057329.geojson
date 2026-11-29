@@ -9,7 +9,20 @@
     "geom:bbox":"46.79689,6.77287,46.79689,6.77287",
     "geom:latitude":6.77287,
     "geom:longitude":46.79689,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"9179661",
+    "gn:asciiname":"Saaxo",
+    "gn:country_code":"SO",
+    "gn:dem":371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6311111,
+    "gn:latitude":6.77287,
+    "gn:longitude":46.79689,
+    "gn:modification_date":"2023-02-02",
+    "gn:name":"Saaxo",
     "gn:population":26000,
+    "gn:timezone":"Africa/Mogadishu",
     "iso:country":"SO",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108757815 (Gaalkacyo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6311111: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6311111"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895057329,
-    "wof:lastmodified":1795735169,
+    "wof:lastmodified":1795933139,
     "wof:name":"Saaxo",
     "wof:parent_id":1108757815,
     "wof:placetype":"locality",

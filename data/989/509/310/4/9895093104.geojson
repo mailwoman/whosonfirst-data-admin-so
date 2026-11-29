@@ -9,7 +9,20 @@
     "geom:bbox":"45.76297,5.76897,45.76297,5.76897",
     "geom:latitude":5.76897,
     "geom:longitude":45.76297,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"9179626",
+    "gn:asciiname":"Balanbale",
+    "gn:country_code":"SO",
+    "gn:dem":330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":342803,
+    "gn:latitude":5.76897,
+    "gn:longitude":45.76297,
+    "gn:modification_date":"2023-01-03",
+    "gn:name":"Balanbale",
     "gn:population":68000,
+    "gn:timezone":"Africa/Addis_Ababa",
     "iso:country":"SO",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85677267 (Galguduud), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 342803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/342803"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895093104,
-    "wof:lastmodified":1795747461,
+    "wof:lastmodified":1795933139,
     "wof:name":"Balanbale",
     "wof:parent_id":85677267,
     "wof:placetype":"locality",
