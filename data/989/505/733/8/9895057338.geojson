@@ -9,6 +9,18 @@
     "geom:bbox":"45.15601,3.94153,45.15601,3.94153",
     "geom:latitude":3.94153,
     "geom:longitude":45.15601,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Ceel Qorof",
+    "gn:country_code":"SO",
+    "gn:dem":253,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176022,
+    "gn:latitude":3.94153,
+    "gn:longitude":45.15601,
+    "gn:modification_date":"2020-08-03",
+    "gn:name":"Ceel Qorof",
+    "gn:timezone":"Africa/Mogadishu",
     "iso:country":"SO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108757825 (Bulo Burto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176022: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176022"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057338,
-    "wof:lastmodified":1795735169,
+    "wof:lastmodified":1795933139,
     "wof:name":"Ceel Qorof",
     "wof:parent_id":1108757825,
     "wof:placetype":"locality",

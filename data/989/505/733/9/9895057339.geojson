@@ -9,6 +9,18 @@
     "geom:bbox":"45.3819,3.80925,45.3819,3.80925",
     "geom:latitude":3.80925,
     "geom:longitude":45.3819,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Dabadey",
+    "gn:country_code":"SO",
+    "gn:dem":198,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176023,
+    "gn:latitude":3.80925,
+    "gn:longitude":45.3819,
+    "gn:modification_date":"2020-08-03",
+    "gn:name":"Dabadey",
+    "gn:timezone":"Africa/Mogadishu",
     "iso:country":"SO",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108757825 (Bulo Burto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176023: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176023"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057339,
-    "wof:lastmodified":1795735169,
+    "wof:lastmodified":1795933139,
     "wof:name":"Dabadey",
     "wof:parent_id":1108757825,
     "wof:placetype":"locality",
