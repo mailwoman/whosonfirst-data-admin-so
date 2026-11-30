@@ -15,6 +15,13 @@
     "lbl:longitude":48.500026,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 58933: \"Garoowe\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/58933"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -308,6 +315,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":58933,
         "wd:id":"Q822679"
     },
     "wof:country":"SO",
@@ -323,7 +331,7 @@
         }
     ],
     "wof:id":1141908891,
-    "wof:lastmodified":1690865925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garoowe",
     "wof:parent_id":1108757881,
     "wof:placetype":"locality",
